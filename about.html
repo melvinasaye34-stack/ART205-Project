@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>About Us</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+<body>
+    <div class="site-header">
+        <nav class="navbar">
+            <div class="logo">
+                <a href="index.html">
+                    <img src="img/images.png" alt="Starz">
+                </a>
+            </div>
+
+        <ul class="nav-links" id="navLinks">
+            <li><a class="active" href="index.html">Home</a></li>
+            <li><a href="about.html">About Us</a></li>
+            <li><a href="contact.html">Contact Us</a></li>
+        </ul>
+        </nav>
+    </div>
+
+    <section class="page-banner">
+        <div>
+            <h1>About Us</h1>
+            <p>We are two student working together to develop the portfolio.</p>
+        </div>
+    </section>
+
+    <section class="section">
+        <div class="section-heading">
+            <h2>Meet Our Team</h2>
+            <p class="section-intro">Different Responbility, Share One Goal, One Team</p>
+        </div>    
+        <div class="team">
+            <article class="member">
+                <img src="img/001.jpg" alt="B. Melvina Saye" class="member-photo" data-member="0" tabindex="0">
+                <h2>B. Melvina Saye</h2>
+                <p>Group Leader</p>
+                <button class="text-button" data-member-button="0">View Profile →</button>
+            </article>
+            <article class="member">
+                <img src="img/002.jpg" alt="Sylvelen K. Kerkula" class="member-photo" data-member="1" tabindex="0">
+                <h2>Sylvelena K. Kerkula</h2>
+                <p>Group Member</p>
+                <button class="text-button" data-member-button="1">View Profile →</button>
+            </article>
+        </div>
+    </section>
+
+    <section class="section">
+        <div class="section-heading">
+            <p class="eyebrow">OUR WORK</p>
+            <h2>Projects Showcase</h2>
+            <p class="section-intro">
+                A selection of the areas we work on as a group.
+            </p>
+        </div>
+
+     <div class="filter-buttons">
+            <button class="filter-btn active" data-filter="all">All</button>
+            <button class="filter-btn" data-filter="development">Development</button>
+            <button class="filter-btn" data-filter="design">Design</button>
+            <button class="filter-btn" data-filter="teamwork">Teamwork</button>
+        </div>
+
+        <div class="project-container gallery">
+            <article class="project-card gallery-item" data-category="development">
+                <div class="feature-icon">🌐</div>
+                <h3>Responsive Portfolio</h3>
+                <p>Creating a multi-page website using HTML, CSS, and JavaScript.</p>
+                <span class="project-tag">Development</span>
+            </article>
+
+            <article class="project-card gallery-item" data-category="design">
+                <div class="feature-icon">🎨</div>
+                <h3>Website Interface</h3>
+                <p>Exploring page layouts, colors, typography, and user experience.</p>
+                <span class="project-tag">Design</span>
+            </article>
+
+            <article class="project-card gallery-item" data-category="teamwork">
+                <div class="feature-icon">👥</div>
+                <h3>Group Collaboration</h3>
+                <p>Sharing tasks, discussing ideas, and working toward a common goal.</p>
+                <span class="project-tag">Teamwork</span>
+            </article>
+        </div>
+    </section>
+    
+    <div id="memberModal" class="modal" aria-hidden="true">
+    <div class="modal-content" role="dialog" aria-modal="true" aria-labelledby="memberModalTitle">
+        <button type="button" class="modal-close" aria-label="Close profile">×</button>
+        <div id="memberDetails">
+            <h2 id="memberModalTitle">B. Melvina Saye</h2>
+            <p class="profile-role">Group Leader</p>
+            <h3>About</h3>
+            <p>Coordinates the project and helps the team stay focused on its goals, deadlines, and assignment requirements.</p>
+            <h3>Relevant skills</h3>
+            <ul class="profile-list">
+                <li>Team coordination</li>
+                <li>Communication</li>
+                <li>Planning</li>
+            </ul>
+            <h3>Project responsibilities</h3>
+            <p>Guides team activities, supports collaboration, follows up on assigned tasks, and helps review the final project.</p>
+        </div>
+    </div>
+    </div>
+    <footer class="site-footer">
+    <div class="footer-container">
+        <div class="footer-section footer-about">
+            <h2>OUR PORTFOLIO</h2>
+            <h4>ART 205 | Responsive Portfolio Website</h4>
+            <p>A team of creative minds building digital experiences through collaboration, innovation, and technology.</p>
+        </div>
+        <div class="footer-section">
+            <h3>Quick Links</h3>
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="about.html">About Us</a></li>
+                <li><a href="contact.html">Contact Us</a></li>
+            </ul>
+        </div>
+        <div class="footer-section">
+            <h3>Contact Information</h3>
+            <p>Email: art205@gmail.com</p>
+            <p>Starz University</p>
+            <p>Monrovia, Liberia</p>
+        </div>
+        <div class="footer-section">
+            <h3>Our Group Work</h3>
+            <div class="footer-socials" aria-label="Social media platforms">
+                <span title="Facebook"><i class="fa-brands fa-facebook-f" aria-hidden="true"></i></span>
+                <span title="Instagram"><i class="fa-brands fa-instagram" aria-hidden="true"></i></span>
+                <span title="TikTok"><i class="fa-brands fa-tiktok" aria-hidden="true"></i></span>
+            </div>
+            <p class="social-note">Art 205 Group Portfolio Project 2026</p>
+        </div>
+    </div>
+    <div class="footer-bottom">
+        <p>© 2026 Group Portfolio. All Rights Reserved.</p>
+        <p>Designed for ART 205 | Starz University</p>
+    </div>
+</footer>
+</body>
+</html>

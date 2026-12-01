@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact Us</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+<body>
+    <div class="site-header">
+        <nav class="navbar">
+            <div class="logo">
+                <a href="index.html">
+                    <img src="img/images.png" alt="Starz">
+                </a>
+            </div>
+
+        <ul class="nav-links" id="navLinks">
+            <li><a class="active" href="index.html">Home</a></li>
+            <li><a href="about.html">About Us</a></li>
+            <li><a href="contact.html">Contact Us</a></li>
+        </ul>
+        </nav>
+    </div>
+
+    <main>
+    <section class="page-banner">
+        <p class="eyebrow">LET'S CONNECT</p>
+        <h1>Contact Us</h1>
+        <p>
+            Have a question or want to learn more about our group?
+            We would be happy to hear from you.
+        </p>
+    </section>
+
+    <section class="section contact-section">
+        <div class="contact-layout">
+            <div class="contact-info">
+                <p class="eyebrow">GET IN TOUCH</p>
+                <h2>We Welcome Your Message</h2>
+                <p>
+                    Thank you for visiting our group portfolio.
+                    Use the form to send us your comments, questions,
+                    or feedback about our work.
+                </p>
+
+                <div class="contact-detail">
+                    <span>🎓</span>
+                    <div>
+                        <h3>University</h3>
+                        <p>Starz University</p>
+                    </div>
+                </div>
+
+                <div class="contact-detail">
+                    <span>📍</span>
+                    <div>
+                        <h3>Location</h3>
+                        <p>Monrovia, Liberia</p>
+                    </div>
+                </div>
+
+                <div class="contact-detail">
+                    <span>📚</span>
+                    <div>
+                        <h3>Project</h3>
+                        <p>2026 Sem. II Art 205 Group Six</p>
+                    </div>
+                </div>
+            </div>
+
+            <form id="contactForm" class="contact-form"  method="POST">
+                <input type="hidden" name="_subject" value="New message from ART 205 Our Gourp portfolio">
+                <h2>Send Us a Message</h2>
+
+                <label for="name">Full Name</label>
+                <input type="text" id="name" name="name" placeholder="Enter your full name" required="">
+
+                <label for="email">Email Address</label>
+                <input type="email" id="email" name="email" placeholder="Enter your email address" required="">
+
+                <label for="subject">Subject</label>
+                <input type="text" id="subject" name="subject" placeholder="Enter the subject" required="">
+
+                <label for="message">Message</label>
+                <textarea id="message" name="message" rows="6" placeholder="Write your message..." required=""></textarea>
+
+                <button class="btn submit-btn" type="submit">Submit Message</button>
+                <p id="formNote" class="form-note" aria-live="polite"></p>
+            </form>
+        </div>
+    </section>
+</main>
+
+<div id="confirmModal" class="modal" aria-hidden="true">
+    <div class="modal-content" role="dialog" aria-modal="true" aria-labelledby="confirmTitle">
+        <h2 id="confirmTitle">Confirm Submission</h2>
+        <p>Are you sure you want to submit this form?</p>
+
+        <div class="modal-actions">
+            <button id="confirmSubmit" class="btn" type="button">Yes, Submit</button>
+            <button id="cancelSubmit" class="btn btn-secondary" type="button">Cancel</button>
+        </div>
+    </div>
+</div>
+
+<footer class="site-footer">
+    <div class="footer-container">
+        <div class="footer-section footer-about">
+            <h2>OUR PORTFOLIO</h2>
+            <h4>ART 205 | Responsive Portfolio Website</h4>
+            <p>A team of creative minds building digital experiences through collaboration, innovation, and technology.</p>
+        </div>
+        <div class="footer-section">
+            <h3>Quick Links</h3>
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="about.html">About Us</a></li>
+                <li><a href="contact.html">Contact Us</a></li>
+            </ul>
+        </div>
+        <div class="footer-section">
+            <h3>Contact Information</h3>
+            <p>Email: art205@gmail.com</p>
+            <p>Starz University</p>
+            <p>Monrovia, Liberia</p>
+        </div>
+        <div class="footer-section">
+            <h3>Our Group Work</h3>
+            <div class="footer-socials" aria-label="Social media platforms">
+                <span title="Facebook"><i class="fa-brands fa-facebook-f" aria-hidden="true"></i></span>
+                <span title="Instagram"><i class="fa-brands fa-instagram" aria-hidden="true"></i></span>
+                <span title="TikTok"><i class="fa-brands fa-tiktok" aria-hidden="true"></i></span>
+            </div>
+            <p class="social-note">Art 205 Group Portfolio Project 2026</p>
+        </div>
+    </div>
+    <div class="footer-bottom">
+        <p>© 2026 Group Portfolio. All Rights Reserved.</p>
+        <p>Designed for ART 205 | Starz University</p>
+    </div>
+</footer>
+</body>
+</html>
